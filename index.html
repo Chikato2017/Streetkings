@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Street Kings — Street King Restaurant &amp; Bar | Gwarinpa, Abuja</title>
+    <meta
+      name="description"
+      content="Generous portions, smoky street jollof, native pasta, soups, and chilled drinks in Gwarinpa, Abuja. Browse the menu, view our gallery, and order online."
+    />
+    <meta property="og:title" content="Street Kings — Street King Restaurant &amp; Bar" />
+    <meta
+      property="og:description"
+      content="Popular street-food restaurant and casual bar in Gwarinpa, Abuja. Full meals under ₦10,000 at 3rd Avenue and 1st Avenue."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Top Navigation Bar -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#top" class="brand-lockup">
+          <span class="brand-emblem" aria-hidden="true">
+            <img src="images/download (2).jpg" />
+          </span>
+          <span class="brand-wordmark">STREET KINGS</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#top" class="nav-link">Home</a>
+          <a href="#experience" class="nav-link">About</a>
+          <a href="#order" class="nav-link">Menu</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#locations" class="nav-link">Locations</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="btn btn-terracotta header-bag-btn"
+            id="openBagBtn"
+            aria-label="Open order bag"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 7h12l1 13H5L6 7z" />
+              <path d="M9 7a3 3 0 0 1 6 0" />
+            </svg>
+            <span>Order Now</span>
+            <span class="bag-count tabular-nums" id="headerBagCount">0</span>
+          </button>
+
+          <button
+            type="button"
+            class="hamburger-btn"
+            id="hamburgerBtn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Hamburger Navigation -->
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#top" class="mobile-nav-link">Home</a>
+          <a href="#experience" class="mobile-nav-link">About Street Kings</a>
+          <a href="#order" class="mobile-nav-link">Menu &amp; Online Order</a>
+          <a href="#gallery" class="mobile-nav-link">Photo Gallery</a>
+          <a href="#locations" class="mobile-nav-link">Locations &amp; Hours</a>
+          <button type="button" class="btn btn-terracotta mobile-nav-cta" id="mobileOpenBagBtn">
+            Open Order Bag (<span id="mobileBagCount">0</span>)
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Hero Section -->
+      <section class="hero-section" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="kicker-tag">• WELCOME TO STREET KINGS</span>
+            <h1 class="hero-title">
+              A LITTLE MORE FLAVOR, A LOT MORE PORTION.
+            </h1>
+            <p class="hero-subtitle">
+              Discover Street King Restaurant &amp; Bar in Gwarinpa, Abuja — smoky party jollof,
+              golden fried rice, spiced native pasta, slow-simmered soups, and grilled proteins at
+              honest prices under ₦10,000.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#order" class="btn btn-terracotta btn-lg">Explore Our Menu</a>
+              <a href="#locations" class="btn btn-outline-light btn-lg">Visit Our Branches</a>
+            </div>
+            <div class="hero-rating-row">
+              <strong class="tabular-nums">4.9</strong>
+              <span class="stars" aria-label="4.9 out of 5 stars">★★★★★</span>
+              <span class="rating-note">Generous meals starting around ₦3,500–₦4,000+ in Gwarinpa</span>
+            </div>
+          </div>
+
+          <div class="hero-media-stage">
+            <div class="hero-peach-card">
+              <div class="hero-photo-wrap">
+                <img
+                  src="images/streetkings_pic (1).jpg"
+                  alt="Steaming pots of party jollof and fried rice behind the Street King tent banner in Gwarinpa"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="photo-fallback" aria-hidden="true"><span>Street Kings</span></div>
+              </div>
+              <div class="hero-floating-badge">
+                <span class="badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2c2 3 5 5 5 10a5 5 0 1 1-10 0c0-3 2-6 5-10z" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Freshly Batched Every Evening</strong>
+                  <span>3rd Ave pots fire up 5:30 PM · Open till 2:00 AM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Dark Espresso Marquee Strip -->
+      <div class="marquee-band" aria-label="Highlights">
+        <div class="marquee-track">
+          <span>MADE FOR BIG APPETITES</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span>FULL MEALS UNDER ₦10,000</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span>3RD AVENUE &amp; 1ST AVENUE, GWARINPA</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span>INDOOR BAR &amp; OUTDOOR TENT</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span>MADE FOR BIG APPETITES</span>
+          <span class="marquee-sep" aria-hidden="true">✦</span>
+          <span>FULL MEALS UNDER ₦10,000</span>
+        </div>
+      </div>
+
+      <!-- 3. Experience Split Section (Photo Collage + Brand Story) -->
+      <section class="section experience-section" id="experience">
+        <div class="container experience-grid">
+          <div class="collage-grid">
+            <div class="collage-tall">
+              <img
+                src="images/streetkings_pic (3).jpg"
+                alt="Steaming giant pot of golden fried rice at Street Kings"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="collage-stack">
+              <div class="collage-top">
+                <img
+                  src="images/streetkings_pic (4).jpg"
+                  alt="Heaped pot of grilled turkey and spiced chicken under night tent lights"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="collage-stat-card">
+                <strong class="tabular-nums">₦3,500+</strong>
+                <span>Starting budget for big street rice, pasta &amp; sides</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="experience-copy">
+            <span class="kicker-tag">• THE STREET KINGS EXPERIENCE</span>
+            <h2 class="section-title">GOOD FOOD. GREAT COMPANY. UNFORGETTABLE FLAVORS.</h2>
+            <p class="section-body">
+              Street King Restaurant &amp; Bar brings Abuja’s late-night street-food energy together
+              with a relaxed casual bar. Whether you pull up to our 3rd Avenue flagship or 1st
+              Avenue Estate corner shop, every plate is heaped high and priced fairly.
+            </p>
+            <ul class="check-list">
+              <li>Large rice portions (jollof &amp; fried rice) around ₦3,000–₦3,500</li>
+              <li>Soups starting from ₦5,500 with rotating native pasta &amp; pepper soup</li>
+              <li>Casual indoor seating, outdoor garden tent, free parking &amp; card payments</li>
+            </ul>
+            <a href="#locations" class="btn btn-espresso">Discover Our Locations</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Menu Categories ("Something Delicious For Every Craving") -->
+      <section class="section categories-section" id="menu">
+        <div class="container">
+          <div class="split-header">
+            <div>
+              <span class="kicker-tag">• OUR MENU</span>
+              <h2 class="section-title">SOMETHING DELICIOUS FOR EVERY CRAVING.</h2>
+            </div>
+            <p class="section-aside">
+              Click any category below to filter our live kitchen menu, customize your portion or
+              swallow, and add items straight to your order bag.
+            </p>
+          </div>
+
+          <div class="category-showcase-grid">
+            <button type="button" class="showcase-card" data-jump-category="rice-pasta">
+              <div class="showcase-img-wrap">
+                <img
+                  src="images/streetkings_pic (5).jpg"
+                  alt="Packed takeaway bowls of Street Kings fried rice and spiced coconut rice"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <h3>RICE &amp; NATIVE PASTA</h3>
+              <p>Smoky party jollof, golden fried rice &amp; spiced native pasta from ₦3,000–₦3,500.</p>
+            </button>
+
+            <button type="button" class="showcase-card" data-jump-category="soups">
+              <div class="showcase-img-wrap">
+                <img
+                  src="images/streetkings_pic (2).jpg"
+                  alt="Hot spiced native pasta and soup bowls packed for takeaway"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <h3>SOUPS, PEPPER SOUP &amp; SWALLOW</h3>
+              <p>Hearty egusi, okro, ogbono &amp; spicy goat meat pepper soup starting from ₦4,500–₦5,500.</p>
+            </button>
+
+            <button type="button" class="showcase-card" data-jump-category="proteins">
+              <div class="showcase-img-wrap">
+                <img
+                  src="images/streetkings_pic (1).jpg"
+                  alt="Pot of crispy grilled turkey, chicken and spiced proteins"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <h3>PROTEINS &amp; CASUAL BAR</h3>
+              <p>Peppered turkey, goat meat asun &amp; grilled chicken priced separately with cold drinks.</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Interactive Menu & Online Ordering Grid ("The Good Stuff Everyone Loves") -->
+      <section class="section menu-order-section" id="order">
+        <div class="container">
+          <div class="split-header">
+            <div>
+              <span class="kicker-tag">• ONLINE ORDERING</span>
+              <h2 class="section-title">THE GOOD STUFF EVERYONE LOVES.</h2>
+            </div>
+            <p class="section-aside">
+              Select your Gwarinpa branch, filter dishes, pick Regular/King portions or swallow
+              options, and place your pickup or delivery order.
+            </p>
+          </div>
+
+          <!-- Branch & Filter Toolbar -->
+          <div class="order-controls-bar">
+            <div class="category-tabs" role="tablist" aria-label="Menu categories">
+              <button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">
+                All Items
+              </button>
+              <button type="button" class="tab-btn" data-category="rice-pasta" role="tab" aria-selected="false">
+                Rice &amp; Pasta
+              </button>
+              <button type="button" class="tab-btn" data-category="soups" role="tab" aria-selected="false">
+                Soups &amp; Swallow
+              </button>
+              <button type="button" class="tab-btn" data-category="proteins" role="tab" aria-selected="false">
+                Proteins &amp; Grill
+              </button>
+              <button type="button" class="tab-btn" data-category="sides-bar" role="tab" aria-selected="false">
+                Sides &amp; Bar
+              </button>
+            </div>
+
+            <div class="toolbar-inputs">
+              <div class="branch-switch" role="group" aria-label="Select Gwarinpa branch">
+                <button type="button" class="branch-pill active" data-branch="3rd-ave">3rd Avenue</button>
+                <button type="button" class="branch-pill" data-branch="1st-ave">1st Avenue</button>
+              </div>
+              <label class="sr-only" for="menuSearch">Search menu</label>
+              <input
+                type="search"
+                id="menuSearch"
+                class="search-input"
+                placeholder="Search jollof, turkey, egusi..."
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <p class="active-branch-banner" id="activeBranchNote">
+            Ordering from 3rd Avenue Flagship · 51 Pa Michael Imoudu Ave (11:00 AM–2:00 AM · Street pots 5:30 PM)
+          </p>
+
+          <!-- 4-Column Product Grid (Exact Match to Reference Cards) -->
+          <div class="product-grid" id="menuGrid" aria-live="polite"></div>
+
+          <div class="empty-menu-state" id="emptyMenuState" hidden>
+            <p>No dishes match your search. Clear your filter to browse the full kitchen menu.</p>
+            <button type="button" class="btn btn-espresso" id="resetFiltersBtn">Show All Dishes</button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 6. About Street Kings Beige Feature Card -->
+      <section class="section about-card-section">
+        <div class="container">
+          <div class="about-feature-card">
+            <div class="about-feature-media">
+              <img
+                src="images/streetkings_pic (6).webp"
+                alt="Guest enjoying a generous plate of fried rice outdoors at Street Kings with parking behind"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="about-feature-copy">
+              <span class="kicker-tag">• ABOUT STREET KINGS</span>
+              <h2 class="section-title">MADE WITH PASSION. SERVED WITH GENEROSITY.</h2>
+              <p class="section-body">
+                Known across Gwarinpa for generous portions and budget-friendly meals under ₦10,000,
+                Street King Restaurant &amp; Bar offers casual indoor seating, an open-air garden
+                tent, free parking, and card payments on every visit.
+              </p>
+              <a href="#dining" class="btn btn-espresso">Explore Dining Features</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Why Choose Us ("Little Details That Make A Big Difference") + 4 Stat Cards -->
+      <section class="section details-section" id="dining">
+        <div class="container">
+          <div class="split-header">
+            <div>
+              <span class="kicker-tag">• ON-SITE &amp; TAKEOUT</span>
+              <h2 class="section-title">LITTLE DETAILS THAT MAKE A BIG DIFFERENCE.</h2>
+            </div>
+            <p class="section-aside">
+              Big street portions are just the beginning. Here is what makes every stop at Street
+              Kings effortless.
+            </p>
+          </div>
+
+          <div class="details-four-grid">
+            <article class="detail-box">
+              <span class="detail-num tabular-nums">01</span>
+              <h3>INDOOR &amp; TENT SEATING</h3>
+              <p>Relax inside the casual bar or enjoy the breeze under our lively outdoor garden tent.</p>
+            </article>
+            <article class="detail-box">
+              <span class="detail-num tabular-nums">02</span>
+              <h3>MEALS UNDER ₦10,000</h3>
+              <p>Hearty plates typically start around ₦3,500–₦4,000+ depending on sides and protein.</p>
+            </article>
+            <article class="detail-box">
+              <span class="detail-num tabular-nums">03</span>
+              <h3>FREE PARKING ON-SITE</h3>
+              <p>Convenient parking right by the tent so pickup runs and late-night hangouts stay easy.</p>
+            </article>
+            <article class="detail-box">
+              <span class="detail-num tabular-nums">04</span>
+              <h3>CARD PAYMENTS ACCEPTED</h3>
+              <p>Pay fast with POS cards, instant bank transfer, or cash at both Gwarinpa branches.</p>
+            </article>
+          </div>
+
+          <div class="stats-four-grid">
+            <div class="stat-box">
+              <strong class="tabular-nums">₦3,500+</strong>
+              <span>Starting Meal Budget</span>
+            </div>
+            <div class="stat-box">
+              <strong class="tabular-nums">&lt; ₦10K</strong>
+              <span>Full Meal With Protein</span>
+            </div>
+            <div class="stat-box">
+              <strong class="tabular-nums">2 Spots</strong>
+              <span>3rd Ave &amp; 1st Ave Estate</span>
+            </div>
+            <div class="stat-box">
+              <strong class="tabular-nums">2:00 AM</strong>
+              <span>3rd Ave Night Closing</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Full-Width Photo Banner ("More Than A Spot. Your Gwarinpa Hangout.") -->
+      <section class="section photo-banner-section">
+        <div class="container">
+          <div class="photo-banner-box">
+            <img
+              src="images/streetkings_pic (1).jpg"
+              alt="Steaming Street Kings evening pots under night lights"
+              referrerpolicy="no-referrer"
+            />
+            <div class="photo-banner-scrim">
+              <span class="kicker-tag kicker-light">• VISIT STREET KINGS</span>
+              <h2>MORE THAN A KITCHEN. A PLACE FOR EVERYDAY HANGOUTS.</h2>
+              <p>
+                Pull up with friends at 51 Pa Michael Imoudu Ave (3rd Avenue) or Corner Shop,
+                Bonny B (1st Avenue Estate). Grab cold drinks, hot pepper soup, or packed jollof.
+              </p>
+              <a href="#order" class="btn btn-terracotta btn-lg">Order For Pickup or Delivery</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Butter-Yellow Highlight Band ("Soups, Proteins & Bar Favorites") -->
+      <section class="section yellow-highlight-section">
+        <div class="container">
+          <div class="split-header">
+            <div>
+              <span class="kicker-tag">• SOUPS, PROTEINS &amp; BAR</span>
+              <h2 class="section-title">SIGNATURE POTS &amp; GRILL, MADE JUST RIGHT.</h2>
+            </div>
+            <p class="section-aside">
+              From rich swallows starting around ₦5,500 to spicy proteins priced separately so you
+              only pay for what you want.
+            </p>
+          </div>
+
+          <div class="yellow-three-grid" id="featuredTriadGrid">
+            <!-- Populated by script.js with quick Add to Order handlers -->
+          </div>
+
+          <div class="yellow-footer-cta">
+            <a href="#order" class="btn btn-espresso">Explore Full Menu &amp; Drinks</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. Locations, Hours & Regulars (3-Column Grid matching Testimonials) -->
+      <section class="section locations-section" id="locations">
+        <div class="container">
+          <div class="split-header">
+            <div>
+              <span class="kicker-tag">• LOCATIONS &amp; HOURS</span>
+              <h2 class="section-title">TWO GWARINPA BRANCHES READY TO SERVE.</h2>
+            </div>
+            <p class="section-aside">
+              Check opening hours before heading out or call ahead for bulk packs and table orders.
+            </p>
+          </div>
+
+          <div class="locations-three-grid">
+            <article class="info-card">
+              <span class="info-stars" aria-hidden="true">★★★★★</span>
+              <h3>3RD AVENUE (MAIN / FLAGSHIP)</h3>
+              <p class="info-address">
+                51 Pa Michael Imoudu Ave, 3rd Avenue, Gwarinpa, Abuja (opposite Cyplac Pharmacy).
+              </p>
+              <p class="info-hours">
+                Listed Open 24 Hours on Google · Instagram hours 11:00 AM–2:00 AM · Street food
+                service starts 5:30 PM–6:00 PM.
+              </p>
+              <p class="info-phone tabular-nums">
+                Phone: <a href="tel:+2347079728047">+234 707 972 8047</a>
+              </p>
+              <div class="info-card-actions">
+                <button type="button" class="btn btn-espresso select-branch-cta" data-select-branch="3rd-ave">
+                  Order From 3rd Ave
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-outline-dark copy-address-btn"
+                  data-copy="51 Pa Michael Imoudu Ave, 3rd Avenue, Gwarinpa, Abuja (opposite Cyplac Pharmacy)"
+                >
+                  Copy Address
+                </button>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <span class="info-stars" aria-hidden="true">★★★★★</span>
+              <h3>1ST AVENUE ESTATE BRANCH</h3>
+              <p class="info-address">
+                Corner Shop, Bonny B, 1st Avenue Estate, Gwarinpa, Abuja.
+              </p>
+              <p class="info-hours">
+                Typically open Tuesday–Sunday, 6:30 PM–11:00 PM. Ideal for evening takeout, rice
+                packs, and casual seating.
+              </p>
+              <p class="info-phone tabular-nums">
+                Phone: <a href="tel:+2349070445076">+234 907 044 5076</a>
+              </p>
+              <div class="info-card-actions">
+                <button type="button" class="btn btn-espresso select-branch-cta" data-select-branch="1st-ave">
+                  Order From 1st Ave
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-outline-dark copy-address-btn"
+                  data-copy="Corner Shop, Bonny B, 1st Avenue Estate, Gwarinpa, Abuja"
+                >
+                  Copy Address
+                </button>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <span class="info-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <h3>BUDGET &amp; PORTION GUIDE</h3>
+              <p class="info-address">
+                "You can get a full, filling meal for under ₦10,000 — starting around ₦3,500–₦4,000+
+                depending on your sides and protein."
+              </p>
+              <p class="info-hours">
+                Rice dishes (party jollof &amp; fried rice) around ₦3,000–₦3,500 for large portions,
+                soups from ₦5,500, and rotating native pasta &amp; pepper soup.
+              </p>
+              <div class="info-quote-author">
+                <span class="quote-mark" aria-hidden="true">”</span>
+                <div>
+                  <strong>Street King Restaurant &amp; Bar</strong>
+                  <span>Daily menu updates &amp; online ordering</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. Photo Gallery Grid ("Good Moments Look Better Here") -->
+      <section class="section gallery-section" id="gallery">
+        <div class="container">
+          <div class="split-header">
+            <div>
+              <span class="kicker-tag">• @STREETKINGRESTAURANTANDBAR</span>
+              <h2 class="section-title">GOOD MOMENTS LOOK BETTER HERE.</h2>
+            </div>
+            <div class="gallery-filters" role="group" aria-label="Filter gallery photos">
+              <button type="button" class="gallery-tab active" data-gallery="all">All</button>
+              <button type="button" class="gallery-tab" data-gallery="pots">From the Pots</button>
+              <button type="button" class="gallery-tab" data-gallery="plates">Takeaway</button>
+              <button type="button" class="gallery-tab" data-gallery="vibe">Tent Vibe</button>
+            </div>
+          </div>
+
+          <div class="gallery-four-grid" id="galleryGrid">
+            <figure class="gallery-tile" data-gallery-cat="pots vibe">
+              <button type="button" class="gallery-trigger" data-index="0" aria-label="View Evening Pot Lineup photo">
+                <img
+                  src="images/streetkings_pic (1).jpg"
+                  alt="Lineup of steaming party jollof and fried rice pots behind Street King banner"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="gallery-tile-cap">
+                <span aria-hidden="true">◎</span>
+                <span>3rd Ave Evening Pots</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-tile" data-gallery-cat="pots">
+              <button type="button" class="gallery-trigger" data-index="1" aria-label="View Golden Fried Rice photo">
+                <img
+                  src="images/streetkings_pic (2).jpg"
+                  alt="Giant steaming pot of golden Nigerian fried rice"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="gallery-tile-cap">
+                <span aria-hidden="true">◎</span>
+                <span>Golden Fried Rice</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-tile" data-gallery-cat="pots vibe">
+              <button type="button" class="gallery-trigger" data-index="2" aria-label="View Peppered Proteins photo">
+                <img
+                  src="images/streetkings_pic (3).jpg"
+                  alt="Heaped pot of grilled turkey and chicken cuts"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="gallery-tile-cap">
+                <span aria-hidden="true">◎</span>
+                <span>Turkey &amp; Chicken Grill</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-tile" data-gallery-cat="plates">
+              <button type="button" class="gallery-trigger" data-index="3" aria-label="View Native Pasta Takeaway photo">
+                <img
+                  src="images/streetkings_pic (4).jpg"
+                  alt="Takeaway pack of spiced native pasta with ponmo"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="gallery-tile-cap">
+                <span aria-hidden="true">◎</span>
+                <span>Spiced Native Pasta</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-tile" data-gallery-cat="plates">
+              <button type="button" class="gallery-trigger" data-index="4" aria-label="View Double Rice Takeaway photo">
+                <img
+                  src="images/streetkings_pic (5).jpg"
+                  alt="Two generously packed takeaway bowls of fried rice and spiced rice"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="gallery-tile-cap">
+                <span aria-hidden="true">◎</span>
+                <span>Generous Rice Packs</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-tile" data-gallery-cat="vibe plates">
+              <button type="button" class="gallery-trigger" data-index="5" aria-label="View Outdoor Dining photo">
+                <img
+                  src="images/streetkings_pic (6).webp"
+                  alt="Diner enjoying fried rice outdoors with free parking behind"
+                  referrerpolicy="no-referrer"
+                />
+              </button>
+              <figcaption class="gallery-tile-cap">
+                <span aria-hidden="true">◎</span>
+                <span>Outdoor Tent &amp; Parking</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. Dark Espresso Bottom CTA Card -->
+      <section class="section bottom-cta-section">
+        <div class="container">
+          <div class="espresso-cta-card">
+            <div class="espresso-cta-copy">
+              <h2>YOUR NEXT HOT PLATE IS WAITING.</h2>
+              <p>
+                Order freshly batched jollof, fried rice, native pasta, or soups right now for
+                pickup or delivery in Gwarinpa.
+              </p>
+              <a href="#order" class="btn btn-terracotta btn-lg">Start Your Order</a>
+            </div>
+            <div class="espresso-cta-media">
+              <img
+                src="images/streetkings_pic (3).jpg"
+                alt="Packed takeaway rice bowls ready from Street Kings"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. Daily Menu Updates / Newsletter Box -->
+      <section class="section newsletter-section">
+        <div class="container">
+          <div class="newsletter-box">
+            <span class="kicker-tag">• DAILY MENU ALERTS</span>
+            <h2>FRESH POT UPDATES IN YOUR INBOX.</h2>
+            <p>
+              Sign up for rotating soup schedules, weekend grill specials, and Street King
+              Restaurant &amp; Bar updates.
+            </p>
+            <form class="newsletter-form" id="newsletterForm" novalidate>
+              <label class="sr-only" for="newsletterEmail">Email address</label>
+              <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email address"
+                required
+              />
+              <button type="submit" class="btn btn-terracotta">Subscribe</button>
+            </form>
+            <p class="newsletter-feedback" id="newsletterFeedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Dark Espresso Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand-lockup footer-lockup">
+            <span class="brand-emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 17h16l-1.5-9-4.5 4-2-6-2 6-4.5-4L4 17z" />
+                <path d="M5 20h14" />
+              </svg>
+            </span>
+            <span class="brand-wordmark">STREET KINGS</span>
+          </a>
+          <p class="footer-desc">
+            Street King Restaurant &amp; Bar — Gwarinpa’s go-to street kitchen and casual bar for
+            generous portions, fair prices, and late-night flavors.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>QUICK LINKS</h4>
+          <a href="#top">Home</a>
+          <a href="#experience">About</a>
+          <a href="#order">Online Order</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#locations">Locations</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>EXPLORE MENU</h4>
+          <a href="#order" data-footer-cat="rice-pasta">Party Jollof &amp; Fried Rice</a>
+          <a href="#order" data-footer-cat="rice-pasta">Native Pasta</a>
+          <a href="#order" data-footer-cat="soups">Soups &amp; Swallow</a>
+          <a href="#order" data-footer-cat="proteins">Turkey &amp; Goat Meat</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>VISIT US</h4>
+          <p class="footer-info-line">51 Pa Michael Imoudu Ave, 3rd Ave, Gwarinpa (opp. Cyplac Pharmacy)</p>
+          <p class="footer-info-line">Corner Shop, Bonny B, 1st Ave Estate, Gwarinpa</p>
+          <a href="tel:+2347079728047" class="tabular-nums">3rd Ave: +234 707 972 8047</a>
+          <a href="tel:+2349070445076" class="tabular-nums">1st Ave: +234 907 044 5076</a>
+          <p class="footer-info-line">3rd Ave: 11 AM–2 AM (24h Google) · 1st Ave: Tue–Sun 6:30–11 PM</p>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Street King Restaurant &amp; Bar (Street Kings). All rights reserved.</p>
+        <p>Casual Indoor Seating · Outdoor Tent · Free Parking · Card Payments Accepted</p>
+      </div>
+    </footer>
+
+    <!-- Slide-Over Order Bag Drawer -->
+    <div class="drawer-backdrop" id="bagDrawerBackdrop" hidden></div>
+    <aside
+      class="bag-drawer"
+      id="bagDrawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="bagDrawerTitle"
+      hidden
+    >
+      <div class="bag-drawer-header">
+        <h2 id="bagDrawerTitle">Your Order Bag</h2>
+        <button type="button" class="icon-close-btn" id="closeBagBtn" aria-label="Close order bag">
+          &times;
+        </button>
+      </div>
+
+      <div class="bag-drawer-body">
+        <div class="drawer-branch-summary">
+          <span>Branch:</span>
+          <strong id="drawerBranchName">3rd Avenue Flagship</strong>
+        </div>
+
+        <div class="fulfillment-toggle" role="group" aria-label="Fulfillment option">
+          <button type="button" class="fulfill-btn active" data-fulfillment="pickup">
+            Pickup (Free)
+          </button>
+          <button type="button" class="fulfill-btn" data-fulfillment="delivery">
+            Gwarinpa Delivery (₦1,000)
+          </button>
+        </div>
+
+        <div class="order-items-list" id="drawerCartItems"></div>
+      </div>
+
+      <div class="bag-drawer-footer">
+        <div class="order-summary-math">
+          <div class="math-row">
+            <span>Subtotal</span>
+            <span class="tabular-nums" id="drawerSubtotal">₦0</span>
+          </div>
+          <div class="math-row">
+            <span id="drawerFeeLabel">Pickup Fee</span>
+            <span class="tabular-nums" id="drawerDeliveryFee">₦0</span>
+          </div>
+          <div class="math-row math-total">
+            <span>Total</span>
+            <span class="tabular-nums" id="drawerTotal">₦0</span>
+          </div>
+        </div>
+        <button type="button" class="btn btn-terracotta btn-full btn-lg" id="drawerCheckoutBtn" disabled>
+          Proceed to Checkout
+        </button>
+      </div>
+    </aside>
+
+    <!-- Checkout Modal -->
+    <div class="modal-backdrop" id="checkoutModalBackdrop" hidden>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+        <div class="modal-header">
+          <h2 id="checkoutModalTitle">Complete Your Order</h2>
+          <button type="button" class="icon-close-btn" id="closeCheckoutBtn" aria-label="Close checkout">
+            &times;
+          </button>
+        </div>
+
+        <form id="checkoutForm" class="checkout-form" novalidate>
+          <div id="checkoutFormFields">
+            <div class="checkout-summary-box" id="checkoutSummaryBox"></div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" placeholder="e.g., Chinedu Okafor" required />
+                <span class="field-error" id="nameError"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone" placeholder="e.g., 0803 123 4567" required />
+                <span class="field-error" id="phoneError"></span>
+              </div>
+            </div>
+
+            <div class="form-field" id="deliveryAddressGroup" hidden>
+              <label for="deliveryAddress">Gwarinpa Delivery Address &amp; Landmark</label>
+              <input type="text" id="deliveryAddress" placeholder="e.g., 2nd Avenue, off 21 Road..." />
+              <span class="field-error" id="addressError"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="paymentMethod">Payment Method</label>
+              <select id="paymentMethod">
+                <option value="Card / POS (Counter or Rider)">Card / POS (Counter or Rider)</option>
+                <option value="Instant Bank Transfer">Instant Bank Transfer</option>
+                <option value="Cash on Pickup / Delivery">Cash on Pickup / Delivery</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="orderNotes">Kitchen Note (Optional)</label>
+              <textarea id="orderNotes" rows="2" placeholder="Extra pepper, pack separately..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-terracotta btn-full btn-lg">
+              Place Order — <span id="checkoutSubmitTotal" class="tabular-nums">₦0</span>
+            </button>
+          </div>
+
+          <div class="order-confirmation" id="orderConfirmation" hidden>
+            <p class="confirm-kicker">Order Confirmed</p>
+            <h3 id="confirmOrderNumber">Order #SK-4821</h3>
+            <p class="confirm-copy" id="confirmMessage"></p>
+            <div class="confirm-receipt" id="confirmReceipt"></div>
+            <button type="button" class="btn btn-espresso btn-full" id="confirmDoneBtn">
+              Back to Menu
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="modal-backdrop" id="lightboxModal" hidden>
+      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Gallery photo viewer">
+        <button type="button" class="icon-close-btn lightbox-close" id="closeLightboxBtn" aria-label="Close viewer">
+          &times;
+        </button>
+        <div class="lightbox-media-wrap">
+          <img id="lightboxImg" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="lightbox-bar">
+          <div class="lightbox-caption">
+            <strong id="lightboxTitle"></strong>
+            <span id="lightboxMeta"></span>
+          </div>
+          <div class="lightbox-nav">
+            <button type="button" class="btn btn-outline-dark" id="lightboxPrevBtn">Previous</button>
+            <button type="button" class="btn btn-outline-dark" id="lightboxNextBtn">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="./script.js"></script>
+    <script></script>
+  </body>
+</html>

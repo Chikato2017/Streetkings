@@ -1948,6 +1948,10 @@ a {
     padding-inline: 16px;
   }
 
+  .header-bag-btn{
+    display: none;
+  }
+
   .section {
     padding-block: 52px;
   }
